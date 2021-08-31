@@ -12,5 +12,5 @@
 |10|testMakeCoffee()|Test make coffee in coffee maker|7|
 |11|testMakeCoffeePriceNegative()|Test make a negative price coffee in coffee maker|7|
 |12|testMakeCoffeeZeroMoney()|Test purchase with 0 money in coffee maker|7|
-|13|testMakeCoffeeZeroMoney()|Test purchase with 0 money in coffee maker|7|
-|14|testMakeCoffeeZeroMoney()|Test purchase with 0 money in coffee maker|7|
+|13|testEditNotAddedRecipe()|Test edit not added recipe|4|
+|14|testAfterPurchaseInventoryCheck()|Test inventory check after finish a purchase|6|
